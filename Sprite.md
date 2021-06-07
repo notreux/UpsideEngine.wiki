@@ -18,7 +18,7 @@ Returns if layers are playing
 #### [Vector2](https://developer.roblox.com/en-us/api-reference/datatype/Vector2) size
 The object size in the workspace
 
-### Inherited from [BaseClass](https://github.com/NotReux/UpsideEngine/wiki/BaseObject#methods):
+### Inherited from [BaseClass](https://github.com/NotReux/UpsideEngine/wiki/BaseObject):
 
 #### [string](https://developer.roblox.com/en-us/articles/String) class *[read-only]*
 A read-only string representing the object class name
@@ -54,7 +54,7 @@ Stops layers ending with layer(layerName)
 #### [void](https://developer.roblox.com/en-us/articles/Nil) setLayer()
 
 
-### Inherited from [BaseClass](https://github.com/NotReux/UpsideEngine/wiki/BaseObject#methods):
+### Inherited from [BaseClass](https://github.com/NotReux/UpsideEngine/wiki/BaseObject):
 
 #### [boolean](https://developer.roblox.com/en-us/articles/Boolean) hasTag([string](https://developer.roblox.com/en-us/articles/String) tagName)
 Retruns if object has a tag(tagName)
@@ -81,13 +81,13 @@ Fired when a layer is triggered
 #### [UEScriptSignal](https://github.com/NotReux/UpsideEngine/wiki/UEScriptSignal) layerEnded([string](https://developer.roblox.com/en-us/articles/String) layerName, [table](https://developer.roblox.com/en-us/articles/Table) layers, [Vector2](https://developer.roblox.com/en-us/api-reference/datatype/Vector2) rectSize, [table](https://developer.roblox.com/en-us/articles/Table) frames)
 Fired when a layer is triggered ended
 
-### Inherited from [BaseClass](https://github.com/NotReux/UpsideEngine/wiki/BaseObject#methods):
+### Inherited from [BaseClass](https://github.com/NotReux/UpsideEngine/wiki/BaseObject):
 
 #### [UEScriptSignal](https://github.com/NotReux/UpsideEngine/wiki/UEScriptSignal) changed([string](https://developer.roblox.com/en-us/articles/String) propertyName)
 Fired when a property is changed in the object, **propertyName** is the property that has been changed
 
-#### [UEScriptSignal](https://github.com/NotReux/UpsideEngine/wiki/UEScriptSignal) collision([BaseObject](#) hit)
+#### [UEScriptSignal](https://github.com/NotReux/UpsideEngine/wiki/UEScriptSignal) collision([BaseObject]((https://github.com/NotReux/UpsideEngine/wiki/BaseObject) hit)
 Fired when a collision is detected in the object, doesn't fired if [canCollide](https://github.com/NotReux/UpsideEngine/wiki/BaseObject#boolean-cancollide) is disabled, **hit** is the object with which it collided
 
-#### [UEScriptSignal](https://github.com/NotReux/UpsideEngine/wiki/UEScriptSignal) collisionEnded([BaseObject](#) hit)
+#### [UEScriptSignal](https://github.com/NotReux/UpsideEngine/wiki/UEScriptSignal) collisionEnded([BaseObject]((https://github.com/NotReux/UpsideEngine/wiki/BaseObject) hit)
 Fired when a object finishes colliding with the object, **hit** is the the object with which it finishes colliding
