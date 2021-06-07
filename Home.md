@@ -7,7 +7,7 @@ UpsideEngine is a a 2d [roblox](https://www.roblox.com/games#/) game engine
 * [Download](https://github.com/NotReux/UpsideEngine/wiki/Download)
 * [Yor first game](https://github.com/NotReux/UpsideEngine/wiki/FirstGame)
 
-### Documentation:
+### Documentation
 
 * [UEScriptConnection](https://github.com/NotReux/UpsideEngine/wiki/UEScriptConnection)
 * [Engine](https://github.com/NotReux/UpsideEngine/wiki/Engine)
