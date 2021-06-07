@@ -32,10 +32,10 @@ The object position in the workspace
 
 ## Methods
 
-#### [boolean](https://developer.roblox.com/en-us/articles/Boolean) hasTag(`string` tagName)
+#### [boolean](https://developer.roblox.com/en-us/articles/Boolean) hasTag([string](https://developer.roblox.com/en-us/articles/String) tagName)
 Retruns if object has a tag(tagName)
 
-#### [void](https://developer.roblox.com/en-us/articles/Nil) addTag(`string` tagName)
+#### [void](https://developer.roblox.com/en-us/articles/Nil) addTag([string](https://developer.roblox.com/en-us/articles/String) tagName)
 Sets a tag(tagName) to the object
 
 #### [void](https://developer.roblox.com/en-us/articles/Nil) removeTag([string](https://developer.roblox.com/en-us/articles/String) **tagName**)
