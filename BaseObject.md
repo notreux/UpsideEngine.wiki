@@ -1,4 +1,11 @@
-# Properties
+* Events can use following this:
+```lua
+object.on(eventName, function(...)
+  -- code here
+end)
+```
+
+## Properties
 
 #### [string](https://developer.roblox.com/en-us/articles/String) class *[readonly]*
 A read-only string representing the object class name
@@ -23,7 +30,8 @@ The object position in the workspace
 
 ***
 
-# Methods
+## Methods
+
 #### [boolean](https://developer.roblox.com/en-us/articles/Boolean) hasTag(`string` tagName)
 Retruns if object has a tag(tagName)
 
@@ -38,3 +46,16 @@ Destroys the object
 
 #### [void](https://developer.roblox.com/en-us/articles/Nil) fire(eventName)
 Fires event(eventName) in the object
+
+***
+
+## Functions
+#### [UEScriptSignal](#) on([string](https://developer.roblox.com/en-us/articles/String) eventName, [function](https://developer.roblox.com/en-us/articles/Function)  callback=nil)
+Returns a UEScriptSignal
+
+***
+
+## Events
+#### [UEScriptConnection](#) collision
+Fired when a collision is detected in the object, doesn't fired if [canCollide](https://github.com/NotReux/UpsideEngine/wiki/BaseObject/_edit#boolean-cancollide) is disabled
+
