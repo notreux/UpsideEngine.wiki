@@ -57,5 +57,5 @@ Returns a UEScriptSignal
 
 ## Events
 #### [UEScriptConnection](#) collision
-Fired when a collision is detected in the object, doesn't fired if [canCollide](https://github.com/NotReux/UpsideEngine/wiki/BaseObject/boolean-cancollide) is disabled
+Fired when a collision is detected in the object, doesn't fired if [canCollide](https://github.com/NotReux/UpsideEngine/wiki/BaseObject#boolean-cancollide) is disabled
 
