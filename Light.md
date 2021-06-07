@@ -1,6 +1,6 @@
 ## Properties
 
-#### [string](https://developer.roblox.com/en-us/articles/String) image*
+#### [string](https://developer.roblox.com/en-us/articles/String) image
 The light image("rbxassetid://yourimageid")
 
 #### [number](https://developer.roblox.com/en-us/articles/Numbers) range
