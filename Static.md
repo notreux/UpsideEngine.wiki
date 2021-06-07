@@ -8,7 +8,7 @@ The object size in the workspace
 
 ### Inherited from [BaseClass](https://github.com/NotReux/UpsideEngine/wiki/BaseObject#methods):
 
-#### [string](https://developer.roblox.com/en-us/articles/String) class *[readonly]*
+#### [string](https://developer.roblox.com/en-us/articles/String) class *[read-only]*
 A read-only string representing the object class name
 
 #### [string](https://developer.roblox.com/en-us/articles/String) name
@@ -17,7 +17,7 @@ Is the object name, can be used to identify multiple objects with the same class
 #### [number](https://developer.roblox.com/en-us/articles/Numbers) rotation
 The object rotation at an angle
 
-#### [boolean](https://developer.roblox.com/en-us/articles/Boolean) loaded *[readonly]*
+#### [boolean](https://developer.roblox.com/en-us/articles/Boolean) loaded *[read-only]*
 Returns if object is fully initialized
 
 #### [boolean](https://developer.roblox.com/en-us/articles/Boolean) canCollide
@@ -56,11 +56,11 @@ Fires event(eventName) in the object
 
 ### Inherited from [BaseClass](https://github.com/NotReux/UpsideEngine/wiki/BaseObject#methods):
 
-#### [UEScriptConnection](https://github.com/NotReux/UpsideEngine/wiki/UEScriptConnection) changed([string](https://developer.roblox.com/en-us/articles/String) propertyName)
+#### [UEScriptSignal](https://github.com/NotReux/UpsideEngine/wiki/UEScriptSignal) changed([string](https://developer.roblox.com/en-us/articles/String) propertyName)
 Fired when a property is changed in the object, **propertyName** is the property that has been changed
 
-#### [UEScriptConnection](https://github.com/NotReux/UpsideEngine/wiki/UEScriptConnection) collision([BaseObject](#) hit)
+#### [UEScriptSignal](https://github.com/NotReux/UpsideEngine/wiki/UEScriptSignal) collision([BaseObject](#) hit)
 Fired when a collision is detected in the object, doesn't fired if [canCollide](https://github.com/NotReux/UpsideEngine/wiki/BaseObject#boolean-cancollide) is disabled, **hit** is the object with which it collided
 
-#### [UEScriptConnection](https://github.com/NotReux/UpsideEngine/wiki/UEScriptConnection) collisionEnded([BaseObject](#) hit)
+#### [UEScriptSignal](https://github.com/NotReux/UpsideEngine/wiki/UEScriptSignal) collisionEnded([BaseObject](#) hit)
 Fired when a object finishes colliding with the object, **hit** is the the object with which it finishes colliding
