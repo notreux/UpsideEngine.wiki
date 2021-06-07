@@ -1,5 +1,6 @@
+## [Home](https://github.com/NotReux/UpsideEngine/wiki/Home)
+
 ### Getting Started
-* [Home](https://github.com/NotReux/UpsideEngine/wiki/Home)
 * [Download](https://github.com/NotReux/UpsideEngine/wiki/Download)
 * [Your first game](https://github.com/NotReux/UpsideEngine/wiki/FirstGame)
 
