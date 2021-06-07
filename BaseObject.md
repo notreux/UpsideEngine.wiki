@@ -43,6 +43,10 @@ Fires event(eventName) in the object
 ***
 
 ## Events
+
+#### [UEScriptConnection](https://github.com/NotReux/UpsideEngine/wiki/UEScriptConnection) loaded([boolean](https://developer.roblox.com/en-us/articles/Boolean) isLoaded)
+Fired when a object is fully initialized
+
 #### [UEScriptConnection](https://github.com/NotReux/UpsideEngine/wiki/UEScriptConnection) changed([string](https://developer.roblox.com/en-us/articles/String) propertyName)
 Fired when a property is changed in the object, **propertyName** is the property that has been changed
 
