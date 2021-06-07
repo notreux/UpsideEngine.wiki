@@ -1,10 +1,3 @@
-* Events can use following this:
-```lua
-object.on(eventName, function(...)
-  -- code here
-end)
-```
-
 ## Properties
 
 #### [string](https://developer.roblox.com/en-us/articles/String) class *[readonly]*
