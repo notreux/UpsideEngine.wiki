@@ -43,11 +43,17 @@ Fires event(eventName) in the object
 ***
 
 ## Functions
-#### [UEScriptSignal](#) on([string](https://developer.roblox.com/en-us/articles/String) eventName, [function](https://developer.roblox.com/en-us/articles/Function)  callback=nil)
+#### [UEScriptSignal](https://github.com/NotReux/UpsideEngine/wiki/UEScriptSignal) on([string](https://developer.roblox.com/en-us/articles/String) eventName, [function](https://developer.roblox.com/en-us/articles/Function)  callback=nil)
 Returns a UEScriptSignal
 
 ***
 
 ## Events
-#### [UEScriptConnection](#) collision([BaseObject](https://github.com/NotReux/UpsideEngine/wiki/BaseObject) hit)
+#### [UEScriptConnection](https://github.com/NotReux/UpsideEngine/wiki/UEScriptConnection) changed([string](https://developer.roblox.com/en-us/articles/String) propertyName)
+Fired when a property is changed in the object, **propertyName** is the property that has been changed
+
+#### [UEScriptConnection](https://github.com/NotReux/UpsideEngine/wiki/UEScriptConnection) collision([BaseObject](#) hit)
 Fired when a collision is detected in the object, doesn't fired if [canCollide](https://github.com/NotReux/UpsideEngine/wiki/BaseObject#boolean-cancollide) is disabled, **hit** is the object with which it collided
+
+#### [UEScriptConnection](https://github.com/NotReux/UpsideEngine/wiki/UEScriptConnection) collisionEnded([BaseObject](#) hit)
+Fired when a object finishes colliding with the object, **hit** is the the object with which it finishes colliding
