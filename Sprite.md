@@ -83,6 +83,9 @@ Fired when a layer is triggered ended
 
 ### Inherited from [BaseClass](https://github.com/NotReux/UpsideEngine/wiki/BaseObject):
 
+#### [UEScriptConnection](https://github.com/NotReux/UpsideEngine/wiki/UEScriptConnection) destroyed()
+Fired when the object is destroyed
+
 #### [UEScriptConnection](https://github.com/NotReux/UpsideEngine/wiki/UEScriptConnection) loaded([boolean](https://developer.roblox.com/en-us/articles/Boolean) isLoaded)
 Fired when a object is fully initialized
 
