@@ -11,5 +11,5 @@ Returns a new engine object
 
 ## Methods
 
-#### [void](https://developer.roblox.com/en-us/articles/Nil) start([ScreenGui](https://developer.roblox.com/en-us/api-reference/class/ScreenGui) renderIn)
+#### [void](https://developer.roblox.com/en-us/articles/Nil) start([GuiBase](#) renderIn)
 Starts the engine internally and renders objects in **renderIn**
