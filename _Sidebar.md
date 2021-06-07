@@ -8,4 +8,6 @@
 ### Documentation
 * [Events](https://github.com/NotReux/UpsideEngine/wiki/Events)
 * [Engine](https://github.com/NotReux/UpsideEngine/wiki/Engine)
-* [BaseObject](https://github.com/NotReux/UpsideEngine/wiki/BaseObject)
+* [StaticObject](https://github.com/NotReux/UpsideEngine/wiki/Static)
+* [SpriteObject](https://github.com/NotReux/UpsideEngine/wiki/Sprite)
+* [LightObject](https://github.com/NotReux/UpsideEngine/wiki/Light)
