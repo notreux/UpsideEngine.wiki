@@ -1,6 +1,6 @@
 ## Properties
 
-#### [string](https://developer.roblox.com/en-us/articles/String) class *[readonly]*
+#### [string](https://developer.roblox.com/en-us/articles/String) class *[read-only]*
 A read-only string representing the object class name
 
 #### [string](https://developer.roblox.com/en-us/articles/String) name
@@ -9,7 +9,7 @@ Is the object name, can be used to identify multiple objects with the same class
 #### [number](https://developer.roblox.com/en-us/articles/Numbers) rotation
 The object rotation at an angle
 
-#### [boolean](https://developer.roblox.com/en-us/articles/Boolean) loaded *[readonly]*
+#### [boolean](https://developer.roblox.com/en-us/articles/Boolean) loaded *[read-only]*
 Returns if object is fully initialized
 
 #### [boolean](https://developer.roblox.com/en-us/articles/Boolean) canCollide
