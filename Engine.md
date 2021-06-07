@@ -9,7 +9,18 @@
 #### [Object](https://github.com/NotReux/UpsideEngine/wiki/Engine#objects) new([string](https://developer.roblox.com/en-us/articles/String) objectName: "static" | "sprite" | "light")
 Returns a new engine object
 
+## Properties
+
+#### [table](https://developer.roblox.com/en-us/articles/Table) workspace *[read-only]*
+Returns the engine workspace, parent of all objects
+
+#### [Frame](https://developer.roblox.com/en-us/api-reference/class/Frame) ambient *[read-only]*
+Returns the engine ambient, can be used to change ambientation
+
 ## Methods
 
 #### [void](https://developer.roblox.com/en-us/articles/Nil) start([GuiBase](#) renderIn)
 Starts the engine internally and renders objects in **renderIn**
+
+#### [void](https://developer.roblox.com/en-us/articles/Nil) robloxGuiEnabler([table](https://developer.roblox.com/en-us/articles/Table) coreTypes, [boolean](https://developer.roblox.com/en-us/articles/Table) enable)
+Enables or disables(toEnable) the roblox core gui's in the coreTypes, every element in coreTypes must be a [CoreGuiType](https://developer.roblox.com/en-us/api-reference/enum/CoreGuiType)
