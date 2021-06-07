@@ -23,4 +23,4 @@ Returns the engine ambient, can be used to change ambientation
 Starts the engine internally and renders objects in **renderIn**
 
 #### [void](https://developer.roblox.com/en-us/articles/Nil) robloxGuiEnabler([table](https://developer.roblox.com/en-us/articles/Table) coreTypes, [boolean](https://developer.roblox.com/en-us/articles/Table) enable)
-Enables or disables(toEnable) the roblox core gui's in the coreTypes, every element in coreTypes must be a [CoreGuiType](https://developer.roblox.com/en-us/api-reference/enum/CoreGuiType)
+Enables or disables(enable) the roblox core gui's in the coreTypes, every element in coreTypes must be a [CoreGuiType](https://developer.roblox.com/en-us/api-reference/enum/CoreGuiType)
