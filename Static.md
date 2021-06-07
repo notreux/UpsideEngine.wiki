@@ -1,5 +1,11 @@
 ## Properties
 
+#### [number](https://developer.roblox.com/en-us/articles/Numbers) zIndex
+The rendering order of the object
+
+#### [Vector2](https://developer.roblox.com/en-us/api-reference/datatype/Vector2) size
+The object size in the workspace
+
 ### Inherited from [BaseClass](https://github.com/NotReux/UpsideEngine/wiki/BaseObject#methods):
 
 #### [string](https://developer.roblox.com/en-us/articles/String) class *[readonly]*
