@@ -1,7 +1,7 @@
 ## Properties
 
-#### [string](https://developer.roblox.com/en-us/articles/String) image *[read-only]*
-A read-only string representing the image of light
+#### [string](https://developer.roblox.com/en-us/articles/String) image*
+The light image("rbxassetid://yourimageid")
 
 #### [number](https://developer.roblox.com/en-us/articles/Numbers) range
 The ligth range
