@@ -9,7 +9,7 @@ The ligth range
 #### [number](https://developer.roblox.com/en-us/articles/Numbers) transparency
 The light transparency
 
-#### [Vector2](https://developer.roblox.com/en-us/api-reference/datatype/Vector2) size
+#### [Vector2](https://developer.roblox.com/en-us/api-reference/datatype/Vector2) size *[read-only]*
 A read-only vector2 represnting the object size in the workspace
 
 ### Inherited from [BaseClass](https://github.com/NotReux/UpsideEngine/wiki/BaseObject#methods):
