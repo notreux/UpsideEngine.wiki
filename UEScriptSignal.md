@@ -8,7 +8,7 @@ This not is a [method](https://developer.roblox.com/en-us/articles/Method), it i
 #### [void](https://developer.roblox.com/en-us/articles/Nil) disconnect()
 Disconnect the callback to the event
 
-#### [string](https://developer.roblox.com/en-us/articles/String) wait()
+#### [any](#) wait()
 Yields until event fired and returns the parameters
 
 ## Examples
