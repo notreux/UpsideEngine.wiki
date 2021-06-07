@@ -1,6 +1,6 @@
 ## Constructor
 
-#### [UEScriptSignal](#) object:on([eventName](https://developer.roblox.com/en-us/articles/String) event, [function](https://developer.roblox.com/en-us/articles/Function) callback=nil)
+#### [UEScriptSignal](#) object:on([string](https://developer.roblox.com/en-us/articles/String) eventName, [function](https://developer.roblox.com/en-us/articles/Function) callback=nil)
 Method to UEScriptSignal creation
 ## Methods
 
