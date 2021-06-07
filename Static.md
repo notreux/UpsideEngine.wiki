@@ -56,6 +56,9 @@ Fires event(eventName) in the object
 
 ### Inherited from [BaseClass](https://github.com/NotReux/UpsideEngine/wiki/BaseObject):
 
+#### [UEScriptConnection](https://github.com/NotReux/UpsideEngine/wiki/UEScriptConnection) loaded([boolean](https://developer.roblox.com/en-us/articles/Boolean) isLoaded)
+Fired when a object is fully initialized
+
 #### [UEScriptSignal](https://github.com/NotReux/UpsideEngine/wiki/UEScriptSignal) changed([string](https://developer.roblox.com/en-us/articles/String) propertyName)
 Fired when a property is changed in the object, **propertyName** is the property that has been changed
 
