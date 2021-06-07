@@ -42,12 +42,6 @@ Fires event(eventName) in the object
 
 ***
 
-## Functions
-#### [UEScriptSignal](https://github.com/NotReux/UpsideEngine/wiki/UEScriptSignal) on([string](https://developer.roblox.com/en-us/articles/String) eventName, [function](https://developer.roblox.com/en-us/articles/Function)  callback=nil)
-Returns a UEScriptSignal
-
-***
-
 ## Events
 #### [UEScriptConnection](https://github.com/NotReux/UpsideEngine/wiki/UEScriptConnection) changed([string](https://developer.roblox.com/en-us/articles/String) propertyName)
 Fired when a property is changed in the object, **propertyName** is the property that has been changed
