@@ -9,8 +9,8 @@ end)
 ```
 
 ```lua
-object.on("changed"):wait()
-print("property changed")
+local property = object.on("changed"):wait()
 -- yields until a property of the object is changed
-```
 
+print(property, ("was changed!, new %s: %s"):format(property, object[property]))
+```
