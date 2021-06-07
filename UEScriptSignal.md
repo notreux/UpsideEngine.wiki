@@ -5,7 +5,7 @@ Method to UEScriptSignal creation
 ## Methods
 
 #### [void](https://developer.roblox.com/en-us/articles/Nil) disconnect()
-Disconnect the callback to the event
+Disconnects the callback to the event
 
 #### [any](#) wait()
 Yields until event fired and returns the parameters
@@ -13,14 +13,14 @@ Yields until event fired and returns the parameters
 ## Examples
 ```lua
 local connection
-connection = object.on("changed", function(property)
+connection = object:on("changed", function(property)
   print(property, ("was changed!, new %s: %s"):format(property, object[property]))
   connection:disconnect()
 end)
 ```
 
 ```lua
-local property = object.on("changed"):wait()
+local property = object:on("changed"):wait()
 -- yields until a property of the object is changed
 
 print(property, ("was changed!, new %s: %s"):format(property, object[property]))
