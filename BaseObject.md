@@ -37,6 +37,9 @@ Removes the object tag(tagName) from the object
 #### [void](https://developer.roblox.com/en-us/articles/Nil) destroy()
 Destroys the object
 
+#### [void](https://developer.roblox.com/en-us/articles/Nil) applySimetry()
+Applies simetry to the object
+
 #### [void](https://developer.roblox.com/en-us/articles/Nil) fire(eventName)
 Fires event(eventName) in the object
 
