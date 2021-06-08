@@ -6,8 +6,8 @@
 
 ## Constructor
 
-#### [Object](https://github.com/NotReux/UpsideEngine/wiki/Engine#objects) new([string](https://developer.roblox.com/en-us/articles/String) objectName: "static" | "sprite" | "light")
-Returns a new engine object
+#### [Object](https://github.com/NotReux/UpsideEngine/wiki/Engine#objects) new([string](https://developer.roblox.com/en-us/articles/String) objectName: "static" | "sprite" | "light", [table](https://developer.roblox.com/en-us/articles/Table) properties)
+Returns a new engine object with properties given in **properties**
 
 ## Properties
 
