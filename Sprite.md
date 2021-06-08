@@ -65,6 +65,9 @@ Sets a tag(tagName) to the object
 #### [void](https://developer.roblox.com/en-us/articles/Nil) removeTag([string](https://developer.roblox.com/en-us/articles/String) **tagName**)
 Removes the object tag(tagName) from the object
 
+#### [void](https://developer.roblox.com/en-us/articles/Nil) applySimetry()
+Applies simetry to the object
+
 #### [void](https://developer.roblox.com/en-us/articles/Nil) destroy()
 Destroys the object
 
