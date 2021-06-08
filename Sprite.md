@@ -45,10 +45,10 @@ The object position in the workspace
 
 ## Methods
 
-#### [void](https://developer.roblox.com/en-us/articles/Nil) play(layerName)
-Plays layers starting with layer(layerName)
+#### [void](https://developer.roblox.com/en-us/articles/Nil) play([string](https://developer.roblox.com/en-us/articles/String) layerName, [number](https://developer.roblox.com/en-us/articles/Numbers) speed)
+Plays layers starting with layer(layerName) with **speed** of speed
 
-#### [void](https://developer.roblox.com/en-us/articles/Nil) stop(layerName)
+#### [void](https://developer.roblox.com/en-us/articles/Nil) stop([string](https://developer.roblox.com/en-us/articles/String) layerName)
 Stops layers ending with layer(layerName)
 
 #### [void](https://developer.roblox.com/en-us/articles/Nil) setLayer()
