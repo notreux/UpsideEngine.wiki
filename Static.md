@@ -35,6 +35,9 @@ The object position in the workspace
 
 ### Inherited from [BaseClass](https://github.com/NotReux/UpsideEngine/wiki/BaseObject):
 
+#### [BaseObject]() extend([string](https://developer.roblox.com/en-us/articles/String) **className**, [table](https://developer.roblox.com/en-us/articles/Table) properties)
+Can be used to create a new class
+
 #### [boolean](https://developer.roblox.com/en-us/articles/Boolean) hasTag([string](https://developer.roblox.com/en-us/articles/String) tagName)
 Retruns if object has a tag(tagName)
 
