@@ -37,7 +37,7 @@ Removes the object tag(tagName) from the object
 #### [void](https://developer.roblox.com/en-us/articles/Nil) destroy()
 Destroys the object
 
-#### [void]() extend([string](https://developer.roblox.com/en-us/articles/String) **className**, [table](https://developer.roblox.com/en-us/articles/Table) properties)
+#### [BaseObject]() extend([string](https://developer.roblox.com/en-us/articles/String) **className**, [table](https://developer.roblox.com/en-us/articles/Table) properties)
 Can be used to create a new class
 
 
