@@ -15,7 +15,7 @@ Returns a new engine object with properties given in **properties**
 Returns the engine workspace, parent of all objects
 
 #### [Frame](https://developer.roblox.com/en-us/api-reference/class/Frame) ambient *[read-only]*
-Returns the engine ambient, can be used to change ambientation
+Returns the engine ambient, can be used to change ambientation, contains a method which is called "getAmbient", returns the instance created by roblox
 
 ## Methods
 
