@@ -3,6 +3,9 @@
 #### [string](https://developer.roblox.com/en-us/articles/String) image
 The light image("rbxassetid://yourimageid")
 
+#### [Color3](https://developer.roblox.com/en-us/api-reference/datatype/Color3) imageColor3
+The light color
+
 #### [number](https://developer.roblox.com/en-us/articles/Numbers) range
 The ligth range
 
