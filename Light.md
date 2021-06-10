@@ -6,7 +6,7 @@ The light image("rbxassetid://yourimageid")
 #### [number](https://developer.roblox.com/en-us/articles/Numbers) range
 The ligth range
 
-#### [number](https://developer.roblox.com/en-us/articles/Numbers) transparency
+#### [number](https://developer.roblox.com/en-us/articles/Numbers) imageTransparency
 The light transparency
 
 #### [Vector2](https://developer.roblox.com/en-us/api-reference/datatype/Vector2) size *[read-only]*
