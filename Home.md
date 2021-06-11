@@ -5,7 +5,7 @@ UpsideEngine is a a 2d [roblox](https://www.roblox.com/games#/) game engine
 
 ### Getting Started
 * [Download](https://github.com/NotReux/UpsideEngine/wiki/Download)
-* [Your first game](https://github.com/NotReux/UpsideEngine/wiki/FirstGame)
+* [Reference Project](https://www.roblox.com/games/6740750192/The-pet-game)
 
 ***
 
