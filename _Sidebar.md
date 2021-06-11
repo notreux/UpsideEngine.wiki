@@ -2,7 +2,7 @@
 
 ### Getting Started
 * [Download](https://github.com/NotReux/UpsideEngine/wiki/Download)
-* [Your first game](https://github.com/NotReux/UpsideEngine/wiki/FirstGame)
+* [Reference project](https://www.roblox.com/games/6740750192/The-pet-game)
 
 ***
 
