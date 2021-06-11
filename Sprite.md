@@ -1,9 +1,9 @@
 ## Properties
 
-#### [table](https://developer.roblox.com/en-us/articles/Table) actions
+#### [table](https://developer.roblox.com/en-us/articles/Table) actions *[read-only]*
 
 
-#### [table](https://developer.roblox.com/en-us/articles/Table) layers
+#### [table](https://developer.roblox.com/en-us/articles/Table) layers *[read-only]*
 
 
 #### [number](https://developer.roblox.com/en-us/articles/Numbers) spriteSpeed
@@ -51,7 +51,9 @@ Plays layers starting with layer(layerName) with **speed** of speed
 #### [void](https://developer.roblox.com/en-us/articles/Nil) stop([string](https://developer.roblox.com/en-us/articles/String) layerName)
 Stops layers ending with layer(layerName)
 
-#### [void](https://developer.roblox.com/en-us/articles/Nil) setLayer()
+#### [void](https://developer.roblox.com/en-us/articles/Nil) setLayer([string](https://developer.roblox.com/en-us/articles/String) layerName, [table](https://developer.roblox.com/en-us/articles/Table) images or [string](https://developer.roblox.com/en-us/articles/String) image, [Vector2](https://developer.roblox.com/en-us/api-reference/datatype/Vector2) rectSize [optional], [table](https://developer.roblox.com/en-us/articles/Table) frames [optional])
+
+Sets a new Layer/Animation for the object. To learn how the third and fourth parameter works please read [this article](https://developer.roblox.com/en-us/api-reference/property/ImageLabel/ImageRectSize).
 
 
 ### Inherited from [BaseClass](https://github.com/NotReux/UpsideEngine/wiki/BaseObject):
