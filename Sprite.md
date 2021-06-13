@@ -45,6 +45,13 @@ The object position in the workspace
 
 ## Methods
 
+#### [dictionary](https://developer.roblox.com/en-us/articles/Boolean) setParallax([Vector2](https://developer.roblox.com/en-us/api-reference/datatype/Vector2) tileSize)
+Returns a dictionary with 2 functions:
+
+[void](https://developer.roblox.com/en-us/articles/Nil) rotate([Vector2](https://developer.roblox.com/en-us/api-reference/datatype/Vector2)): rotates the image
+
+[void](https://developer.roblox.com/en-us/articles/Nil) disable(): disables the parallax mode
+
 #### [void](https://developer.roblox.com/en-us/articles/Nil) play([string](https://developer.roblox.com/en-us/articles/String) layerName, [number](https://developer.roblox.com/en-us/articles/Numbers) speed)
 Plays layers starting with layer(layerName) with **speed** of speed
 
