@@ -17,6 +17,13 @@ A read-only vector2 represnting the object size in the workspace
 
 ### Inherited from [BaseClass](https://github.com/NotReux/UpsideEngine/wiki/BaseObject):
 
+#### [dictionary](https://developer.roblox.com/en-us/articles/Boolean) setParallax([Vector2](https://developer.roblox.com/en-us/api-reference/datatype/Vector2) tileSize)
+Returns a dictionary with 2 functions:
+
+[void](https://developer.roblox.com/en-us/articles/Nil) rotate([Vector2](https://developer.roblox.com/en-us/api-reference/datatype/Vector2)): rotates the image
+
+[void](https://developer.roblox.com/en-us/articles/Nil) disable(): disables the parallax mode
+
 #### [string](https://developer.roblox.com/en-us/articles/String) class *[read-only]*
 A read-only string representing the object class name
 
