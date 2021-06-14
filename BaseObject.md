@@ -67,7 +67,7 @@ Fired when a object is fully initialized
 #### [UEScriptConnection](https://github.com/NotReux/UpsideEngine/wiki/UEScriptConnection) changed([string](https://developer.roblox.com/en-us/articles/String) propertyName)
 Fired when a property is changed in the object, **propertyName** is the property that has been changed
 
-#### [UEScriptConnection](https://github.com/NotReux/UpsideEngine/wiki/UEScriptConnection) collision([BaseObject](#) hit)
+#### [UEScriptConnection](https://github.com/NotReux/UpsideEngine/wiki/UEScriptConnection) collision([BaseObject](#) hit, [Vector2](https://developer.roblox.com/en-us/api-reference/datatype/Vector2) Direction)
 Fired when a collision is detected in the object, doesn't fired if [canCollide](https://github.com/NotReux/UpsideEngine/wiki/BaseObject#boolean-cancollide) is disabled, **hit** is the object with which it collided
 
 #### [UEScriptConnection](https://github.com/NotReux/UpsideEngine/wiki/UEScriptConnection) collisionEnded([BaseObject](#) hit)
